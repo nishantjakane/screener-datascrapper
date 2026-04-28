@@ -14,7 +14,11 @@ const headers = {
   "accept": "*/*",
   "accept-encoding": "gzip, deflate, br, zstd",
   "accept-language": "en-US,en;q=0.9",
-  "cookie": "csrftoken=7vNNi6aKKPzj9xaJB98BnY0EXqBy1Ixj; sessionid=g7lbnh7o49ai8ashci4xniy5ryo2a7vy",
+
+  // IMPORTANT: Replace the cookie value with your own valid session cookies.
+  // These are required for authenticated requests to Screener.in and may expire over time.
+  "cookie": "csrftoken=YOUR_TOKEN; sessionid=YOUR_SESSION_ID",
+
   "priority": "u=1, i",
   "referer": url,
   "sec-ch-ua": '"Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"',
